@@ -18,8 +18,7 @@ By the end, a student should be able to:
 
 ```text
 .
-├─ 03-nodejs-fundamentals.md
-├─ 06-expressjs-foundation.md
+├─ 01-nodejs-fundamentals.md
 ├─ 08-authentication-and-security.md
 ├─ assignments/
 │  ├─ nodejs-fundamentals/
@@ -46,8 +45,7 @@ By the end, a student should be able to:
 For each module:
 
 1. **Read the chapter**
-   - `03-nodejs-fundamentals.md`
-   - `06-expressjs-foundation.md`
+   - `01-nodejs-fundamentals.md`
    - `08-authentication-and-security.md`
 2. **Do the assignment(s) for that chapter** in `assignments/<module>/`
 3. **Drill with practice sheets** from `practice-sheets/`
@@ -55,12 +53,12 @@ For each module:
 
 ## Suggested Order
 
-1. `03-nodejs-fundamentals.md`
-   - Assignments: `nodejs-fundamentals/`
-   - Practice sheet: `nodejs-fundamentals-practice-sheet.md`
-2. `06-expressjs-foundation.md`
-   - Assignments: `expressjs-foundation/`
-   - Practice sheet: `expressjs-foundation-practice-sheet.md`
+1. `01-nodejs-fundamentals.md`
+   - Assignments: `nodejs-fundamentals/`, `expressjs-foundation/`
+   - Practice sheets: `nodejs-fundamentals-practice-sheet.md`, `expressjs-foundation-practice-sheet.md`
+2. `08-authentication-and-security.md`
+   - Assignments: `authentication-and-security/`
+   - Practice sheet: `authentication-and-security-practice-sheet.md`
 3. `08-authentication-and-security.md`
    - Assignments: `authentication-and-security/`
    - Practice sheet: `authentication-and-security-practice-sheet.md`
